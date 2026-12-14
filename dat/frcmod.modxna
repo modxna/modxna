@@ -133,6 +133,7 @@ Br-CK-N*	82.5    116.25              SOURCE5            5    0.0824
 Br-CM-N*	83.5    116.15              SOURCE5            5    0.0824
 Br-CT-CA	64.3    108.92      SOURCE4_SOURCE5           35    2.3703
 Br-CA-S		72.8    125.62
+Br-CM-CM        63.1    121.03      SOURCE4_SOURCE5           18    0.8426
 F -CM-C		90.3    122.87      SOURCE4_SOURCE5           37    0.6494
 F -CM-CM	90.3    122.87      SOURCE4_SOURCE5           37    0.6494
 F -CM-CA	67.8    110.00              SOURCE2            1
